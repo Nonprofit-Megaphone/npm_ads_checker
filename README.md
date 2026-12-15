@@ -12,7 +12,7 @@ per domain back to the Sheet.
 - **Runs on:** Google Cloud Run, service `ads-checker` in project
   `central-search-harmony` (us-central1)
 - **Spreadsheet:** [`1eSozbeuS1vO92IlTNk2ZfQVPvd8-LJNG_HXhyCTjuRY`](https://docs.google.com/spreadsheets/d/1eSozbeuS1vO92IlTNk2ZfQVPvd8-LJNG_HXhyCTjuRY/edit)
-  — the same workbook as the [Website Analyzer](https://github.com/NickBochenekNPM/websiteAnalyzer)
+  — the same workbook as the [Website Analyzer](https://github.com/Nonprofit-Megaphone/websiteAnalyzer)
 - **Read this in Google Docs:** [Ads Checker — README](https://docs.google.com/document/d/1PZNOhckXx9VuvouGtJ1Z6ETOcKmwMYPqOtZ1eE5pC9k/edit),
   or **Sheet Tools → Help: Ads Checker** in the Sheet. It's updated
   automatically from this file (see [README sync](#readme-sync)).
@@ -255,7 +255,7 @@ gcloud run services add-iam-policy-binding ads-checker \
 The workbook's Apps Script project is shared with the Website Analyzer, and
 Apps Script allows only one `onOpen()` per project, so the single menu is
 defined in the Website Analyzer repo's
-[`apps-script/Menu.gs`](https://github.com/NickBochenekNPM/websiteAnalyzer/blob/main/apps-script/Menu.gs).
+[`apps-script/Menu.gs`](https://github.com/Nonprofit-Megaphone/websiteAnalyzer/blob/main/apps-script/Menu.gs).
 `scripts/sheet_menu.gs` here deliberately has no `onOpen()`. It defines
 `runAdsCheck()` and `initWorkspace()`, which that menu calls by name.
 
@@ -276,7 +276,7 @@ the Doc**: the Doc is overwritten on every sync.
 It signs in to Google as `readme-sync@central-search-harmony.iam.gserviceaccount.com`
 through workload identity federation, so no key is stored in GitHub. That
 account's only access is Editor on the two README Docs. The Website Analyzer
-README's [README sync](https://github.com/NickBochenekNPM/websiteAnalyzer#readme-sync)
+README's [README sync](https://github.com/Nonprofit-Megaphone/websiteAnalyzer#readme-sync)
 section covers how it works and what to do if a sync fails. The script,
 `.github/scripts/sync_readme_to_doc.py`, is identical in both repos.
 
